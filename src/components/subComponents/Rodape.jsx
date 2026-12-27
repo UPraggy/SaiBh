@@ -17,6 +17,7 @@ function Rodape() {
                 </div>
 
                 <div className="rodapeInfo">
+                    <a className="rodapeFonte" href="https://upraggy.github.io/projetos-docs/" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>Central de projetos</a>
                     <span className="rodapeFonte">
                         <Icone nome="sol" size={14} /> Clima ao vivo por Open-Meteo
                     </span>
